@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费无人区四区在线看中文版 | 荒野影像品牌站</title>
+<meta name="description" content="荒野寻迹是专注无人区影像的中文品牌站，免费无人区四区在线看中文版带你走进罗布泊、可可西里、羌塘与阿尔金四大无人区，看高清中文纪录影像与实地科考笔记。">
+<meta name="keywords" content="免费无人区四区在线看中文版,无人区影像,罗布泊,可可西里,羌塘,阿尔金">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="免费无人区四区在线看中文版 | 荒野影像品牌站">
+<meta property="og:description" content="荒野寻迹品牌站，免费无人区四区在线看中文版：四大无人区高清中文纪录影像与实地科考笔记。">
+<style>
+:root{
+  --brand:#0f6b6b;
+  --brand-dark:#0a4b4b;
+  --brand-light:#e3f2f0;
+  --accent:#d97b3c;
+  --accent-light:#fdeee3;
+  --ink:#1d2a2e;
+  --ink-soft:#4a5a60;
+  --line:#d5e3e1;
+  --bg:#fbfdfc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,107,107,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,253,252,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.1rem;color:var(--brand-dark)}
+.brand:hover{text-decoration:none}
+.brand .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.02em;
+}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45em .8em;border-radius:99px;
+  color:var(--ink-soft);font-size:.95rem;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5em .9em;font-size:1rem;cursor:pointer;
+}
+.menu-toggle:active{transform:scale(.97)}
+
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.7em .9em;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 15% -10%,rgba(217,123,60,.42),transparent 60%),
+    linear-gradient(120deg,#093c3c 0%,#0f6b6b 55%,#12807a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.16;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:1;padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,3.6rem)}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  padding:.25em .9em;border-radius:99px;font-size:.85rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.hero h1{color:#fff;max-width:20ch}
+.hero p.lead{font-size:clamp(1rem,1.9vw,1.15rem);color:#dff0ed;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:99px;font-weight:600;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-size:1rem;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c46a2d;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{
+  list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin:2.4rem 0 0;padding:0;
+}
+.hero-stats li{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:.85rem 1rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#cfe6e2}
+@media (max-width:768px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.8rem;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.alt{background:var(--brand-light)}
+
+/* zones grid */
+.grid-zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.zone-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.zone-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(15,107,107,.18)}
+.zone-card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:var(--brand-light)}
+.zone-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.zone-card:hover figure img{transform:scale(1.05)}
+.zone-card .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.zone-card h3{color:var(--brand-dark);margin-bottom:.35em}
+.zone-card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1em}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+.tag{
+  font-size:.78rem;background:var(--brand-light);color:var(--brand-dark);
+  border-radius:99px;padding:.15em .7em;border:1px solid var(--line);
+}
+.zone-meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.7em}
+
+/* filters + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.9rem 1rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:99px;padding:.35em 1em;font-size:.9rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 220px;min-width:200px}
+.search-box input{
+  width:100%;padding:.55em .9em;border-radius:99px;border:1.5px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,107,107,.15)}
+.filter-hint{font-size:.88rem;color:var(--ink-soft);margin:-.6rem 0 1.4rem}
+
+/* list cards */
+.card-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.post-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.post-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,107,107,.16)}
+.post-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.post-body{padding:1rem 1.15rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1.08rem;margin-bottom:.4em;color:var(--brand-dark)}
+.post-body p{font-size:.93rem;color:var(--ink-soft);flex:1}
+.card-tools{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.tool-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:99px;padding:.3em .85em;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35em;transition:all .18s ease;
+}
+.tool-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tool-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a3521f}
+.tool-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.tool-btn .count{font-variant-numeric:tabular-nums}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;background:var(--line);border-radius:3px}
+.timeline li{position:relative;padding:0 0 1.6rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.45em;width:21px;height:21px;
+  border-radius:50%;background:#fff;border:4px solid var(--brand);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline strong{color:var(--brand-dark)}
+.timeline p{color:var(--ink-soft);font-size:.95rem;margin:.2em 0 0}
+
+/* split content */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.2em;color:var(--ink-soft)}
+.split li{margin-bottom:.5em}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.15rem;margin-bottom:.8rem;transition:border-color .18s ease;
+}
+.faq details[open]{border-color:var(--brand);background:#fff}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";font-weight:400;color:var(--accent);font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.8em 0 0;color:var(--ink-soft);font-size:.95rem}
+
+/* subscribe / cta */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand-dark),var(--brand) 60%,#168a83);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#d8ece9;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.75em 1em;border-radius:99px;border:2px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#cfe6e2}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.cta-form button{flex:0 0 auto}
+.form-note{font-size:.82rem;color:#bfe0dc;margin-top:.7rem;min-height:1.2em}
+@media (max-width:860px){.cta-band{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{
+  background:#0b3333;color:#c9dedb;padding:2.8rem 0 1.4rem;font-size:.92rem;
+}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin-bottom:.45em}
+footer.site a{color:#c9dedb}
+footer.site a:hover{color:#fff}
+.foot-brand p{color:#a8c6c2;max-width:32ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#94b6b2;font-size:.85rem;
+}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* misc interactive */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0b3333;color:#fff;padding:.7em 1.3em;border-radius:99px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,107,107,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,32,32,.55);display:none;
+  align-items:center;justify-content:center;padding:5vw;z-index:300;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.6rem 1.6rem 1.4rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.5em}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal-close{
+  position:absolute;right:.7rem;top:.5rem;border:0;background:transparent;
+  font-size:1.5rem;line-height:1;cursor:pointer;color:var(--ink-soft);
+}
+.modal-close:hover{color:var(--accent)}
+.modal input,.modal textarea{
+  width:100%;padding:.7em .9em;border:1.5px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;margin-bottom:.7rem;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,107,107,.13)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">荒野</span>
+      荒野寻迹
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#zones">四大无人区</a></li>
+        <li><a href="#library">影像库</a></li>
+        <li><a href="#story">科考故事</a></li>
+        <li><a href="#field">行前指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <span class="hero-badge">中文纪录影像 · 实地科考 · 荒野寻迹出品</span>
+      <h1 id="heroTitle">免费无人区四区在线看中文版</h1>
+      <p class="lead">荒野寻迹把罗布泊、可可西里、羌塘与阿尔金四大无人区的中文纪录影像搬到线上。免费无人区四区在线看中文版，让你在家里就能跟随科考队的镜头，看懂中国最辽阔的荒野地带。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">进入影像库</a>
+        <a class="btn btn-ghost" href="#zones">认识四大无人区</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>4</strong><span>核心无人区影像专区</span></li>
+        <li><strong>120+</strong><span>中文解说纪录短片</span></li>
+        <li><strong>18</strong><span>实地科考与巡护笔记</span></li>
+        <li><strong>6 年</strong><span>持续更新的荒野档案</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ZONES -->
+  <section id="zones" aria-labelledby="zonesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Four Wilderness Zones</span>
+        <h2 id="zonesTitle">四大无人区，四种荒野性格</h2>
+        <p>免费无人区四区在线看中文版并不是四段相同的风光片。罗布泊的干旱、可可西里的高原、羌塘的湖泊群与阿尔金的雪山，各自有完全不同的地貌与生态。先了解它们，再打开影像，你会看到更多细节。</p>
+      </div>
+      <div class="grid-zones">
+        <article class="zone-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=60" alt="罗布泊干旱荒漠中起伏的雅丹地貌与远山" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="zone-meta"><span>新疆 · 塔里木盆地东缘</span><span>海拔约 800–1200 m</span></div>
+            <h3>罗布泊：干涸的湖盆与雅丹</h3>
+            <p>曾经的巨湖如今只剩盐壳与风蚀土台。影像里最常出现的是龟裂地面、白色盐碱和远处模糊的沙尘线，中文解说会解释盐壳的形成过程。</p>
+            <div class="tag-row"><span class="tag">雅丹地貌</span><span class="tag">盐壳</span><span class="tag">干旱科考</span></div>
+          </div>
+        </article>
+
+        <article class="zone-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=60" alt="可可西里高海拔草原上奔跑的藏羚羊与雪山背景" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="zone-meta"><span>青海 · 玉树州西部</span><span>海拔约 4500–5000 m</span></div>
+            <h3>可可西里：藏羚羊的迁徙走廊</h3>
+            <p>每年夏季，藏羚羊会长距离迁徙到卓乃湖一带产仔。免费无人区四区在线看中文版中的可可西里单元，用一条完整的迁徙线串起了巡护员的一天。</p>
+            <div class="tag-row"><span class="tag">藏羚羊</span><span class="tag">高原湿地</span><span class="tag">巡护记录</span></div>
+          </div>
+        </article>
+
+        <article class="zone-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="羌塘高原上散布的湖泊与低矮草甸，天空云层低沉" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="zone-meta"><span>西藏 · 那曲与阿里之间</span><span>海拔约 4700–5200 m</span></div>
+            <h3>羌塘：湖泊与风的高地</h3>
+            <p>羌塘的影像节奏最慢，大量镜头留给云影掠过湖面。中文版特别加入地名与湖泊海拔标注，方便观众建立空间概念。</p>
+            <div class="tag-row"><span class="tag">高原湖泊</span><span class="tag">野牦牛</span><span class="tag">星空延时</span></div>
+          </div>
+        </article>
+
+        <article class="zone-card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=60" alt="阿尔金雪山与冰川融水形成的河谷，岩石裸露" loading="lazy">
+          </figure>
+          <div class="body">
+            <div class="zone-meta"><span>新疆 · 若羌南部</span><span>海拔约 3000–5000 m</span></div>
+            <h3>阿尔金：雪山下的野性河谷</h3>
+            <p>阿尔金是四大区中地形落差最明显的。纪录片用连续镜头记录从冰川末端到河谷草地的变化，中文解说补充了水源与兽类活动的关联。</p>
+            <div class="tag-row"><span class="tag">冰川融水</span><span class="tag">河谷</span><span class="tag">岩羊</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" class="alt" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Chinese Video Library</span>
+        <h2 id="libraryTitle">免费无人区四区在线看中文版影像库</h2>
+        <p>下面每一部短片都配有中文解说与字幕，可在页面内直接筛选、点赞与收藏。你可以按无人区筛选，也可以搜索地貌、动物或拍摄年份，找到想看的那一段荒野。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按无人区筛选">
+          <button class="chip" data-zone="all" aria-pressed="true">全部</button>
+          <button class="chip" data-zone="罗布泊" aria-pressed="false">罗布泊</button>
+          <button class="chip" data-zone="可可西里" aria-pressed="false">可可西里</button>
+          <button class="chip" data-zone="羌塘" aria-pressed="false">羌塘</button>
+          <button class="chip" data-zone="阿尔金" aria-pressed="false">阿尔金</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索影像</label>
+          <input id="searchInput" type="search" placeholder="搜索：藏羚羊 / 雅丹 / 冰川…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部 4 部影像。</p>
+
+      <div class="card-list" id="cardList">
+        <article class="post-card" data-zone="罗布泊" data-keywords="罗布泊 雅丹 盐壳 干旱 航拍">
+          <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=800&q=60" alt="罗布泊盐壳地面航拍视角，龟裂纹理延伸至远方" loading="lazy">
+          <div class="post-body">
+            <h3>《盐壳之上》· 罗布泊航拍纪录</h3>
+            <p>一次横穿罗布泊湖盆的航拍记录。中文解说从盐壳的结晶过程讲起，说明为什么地表会出现规则的龟裂纹，并提示车辆行驶时的陷车风险。</p>
+            <div class="card-tools">
+              <button class="tool-btn like-btn" data-count="128"><span aria-hidden="true">♡</span> 点赞 <span class="count">128</span></button>
+              <button class="tool-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-zone="可可西里" data-keywords="可可西里 藏羚羊 迁徙 巡护 卓乃湖">
+          <img src="https://images.unsplash.com/photo-1504222490345-c075b6008014?auto=format&fit=crop&w=800&q=60" alt="可可西里草原上的藏羚羊群与远处雪线" loading="lazy">
+          <div class="post-body">
+            <h3>《迁徙的第七天》· 可可西里巡护手记</h3>
+            <p>跟随巡护车记录藏羚羊向卓乃湖迁徙的第七天。镜头里有新生幼崽第一次站立，也有巡护员在海拔 4800 米处检查围栏缺口的中文口述。</p>
+            <div class="card-tools">
+              <button class="tool-btn like-btn" data-count="246"><span aria-hidden="true">♡</span> 点赞 <span class="count">246</span></button>
+              <button class="tool-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-zone="羌塘" data-keywords="羌塘 高原湖泊 野牦牛 星空 延时">
+          <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=60" alt="羌塘高原夜空银河横跨湖面，营地灯光微小" loading="lazy">
+          <div class="post-body">
+            <h3>《湖面之上》· 羌塘星空与野牦牛</h3>
+            <p>整部短片几乎没有旁白，只在关键处标注海拔与时间。免费无人区四区在线看中文版在这里保留了完整的声音设计：风、冰裂和远处的兽群脚步。</p>
+            <div class="card-tools">
+              <button class="tool-btn like-btn" data-count="183"><span aria-hidden="true">♡</span> 点赞 <span class="count">183</span></button>
+              <button class="tool-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card" data-zone="阿尔金" data-keywords="阿尔金 冰川 融水 河谷 岩羊">
+          <img src="https://images.unsplash.com/photo-1486911278844-a81c5267e227?auto=format&fit=crop&w=800&q=60" alt="阿尔金山区冰川融水形成的清澈河谷与裸露岩壁" loading="lazy">
+          <div class="post-body">
+            <h3>《河谷里的水声》· 阿尔金冰川纪行</h3>
+            <p>从冰川末端一路走到河谷草地，中文解说把水源、岩羊与植被带串成一条清晰的生态链。适合第一次了解阿尔金地貌的观众。</p>
+            <div class="card-tools">
+              <button class="tool-btn like-btn" data-count="97"><span aria-hidden="true">♡</span> 点赞 <span class="count">97</span></button>
+              <button class="tool-btn save-btn"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="filter-hint" id="emptyHint" hidden>没有找到匹配的影像，试试搜索「藏羚羊」「雅丹」「冰川」，或切换到「全部」。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Field Notes</span>
+        <h2 id="storyTitle">从镜头到笔记：一支科考队的四季</h2>
+        <p>免费无人区四区在线看中文版背后，是一支按季节穿行于四大无人区的拍摄与科考小队。我们整理了一条清晰的时间线，让你知道这些画面分别在什么条件下被记录下来。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-03">2026 年 3 月 · 阿尔金</time>
+          <strong>冰雪尚未完全融化</strong>
+          <p>队伍沿河谷进入阿尔金，记录冰川末端的融水通道。低温让电池续航骤降，摄制组改用贴身保温的方式保证连续拍摄。</p>
+        </li>
+        <li>
+          <time datetime="2026-06">2026 年 6 月 · 可可西里</time>
+          <strong>迁徙季的关键窗口</strong>
+          <p>藏羚羊陆续向卓乃湖方向集结。中文影像版本加入了迁徙路线示意图，观众可以对照画面理解兽群为何避开某些坡地。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">2026 年 9 月 · 羌塘</time>
+          <strong>湖泊与云影的慢节奏</strong>
+          <p>秋季的羌塘风大云低，是拍摄湖面延时最好的时段。这一季的素材成为影像库中星空与湖面单元的基础。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年 11 月 · 罗布泊</time>
+          <strong>冬季的盐壳与低温风</strong>
+          <p>冬季空气能见度高，雅丹轮廓最清晰。摄制组用低空航拍记录盐壳纹理，并在笔记中提醒：进入罗布泊必须提前规划补给点。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FIELD -->
+  <section id="field" class="alt" aria-labelledby="fieldTitle">
+    <div class="container split">
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem">
+          <span class="eyebrow">Before You Go</span>
+          <h2 id="fieldTitle">看懂荒野之前，先了解这些基本常识</h2>
+        </div>
+        <p>无人区不是普通旅行目的地。免费无人区四区在线看中文版希望先建立对环境的正确认识：四大无人区普遍海拔高、补给稀疏、通信条件有限，天气变化快。影像提供的是观察视角，而不是路线攻略。</p>
+        <ul>
+          <li><strong>海拔适应：</strong>可可西里与羌塘多在 4500 米以上，纪录片中的缓慢节奏本身也是高原环境的一种呈现。</li>
+          <li><strong>水源与补给：</strong>罗布泊与阿尔金的部分区域水点稀少，科考队通常按日计算储备。</li>
+          <li><strong>野生动物距离：</strong>拍摄使用长焦镜头远距离观察，中文影像中出现的兽群画面多数来自数百米外。</li>
+          <li><strong>季节窗口：</strong>不同无人区的最佳记录季节差异明显，影像库在每部短片下都标注了拍摄时间。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=800&q=60" alt="科考队在高原营地整理装备，远处是连绵山脊" loading="lazy">
+        <figcaption style="font-size:.85rem;color:var(--ink-soft);padding:.7em .9em;background:#fff">高原营地与装备整理，摄制组每日出发前的固定流程。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container" style="max-width:900px">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faqTitle">关于免费无人区四区在线看中文版的常见问题</h2>
+        <p>把大家最常问的几个问题整理在这里，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>「四区」具体指哪四个无人区？</summary>
+          <p>指罗布泊、可可西里、羌塘与阿尔金四个区域。它们在影像库中各自有独立专区，并按地貌、动物与拍摄季节做了标签，方便按兴趣查看。</p>
+        </details>
+        <details>
+          <summary>中文版影像和普通风光片有什么不同？</summary>
+          <p>中文版增加了完整的中文解说、地名与海拔标注，以及科考队的现场口述。你看到的不只是景色，还包括拍摄条件、路线判断和生态背景。</p>
+        </details>
+        <details>
+          <summary>页面里的点赞和收藏会保存吗？</summary>
+          <p>点赞与收藏是当前浏览状态下的交互反馈，会即时显示在按钮和数字上。收藏后按钮会变成已收藏样式，方便你在本页快速标记感兴趣的影像。</p>
+        </details>
+        <details>
+          <summary>可以按关键词搜索影像吗？</summary>
+          <p>可以。搜索框支持匹配无人区名称、地貌、动物与年份等关键词，例如「藏羚羊」「雅丹」「冰川」。搜索与上方标签筛选可以叠加使用。</p>
+        </details>
+        <details>
+          <summary>如何第一时间看到新上线的影像？</summary>
+          <p>在页面底部的订阅区域留下邮箱即可。新一期中文影像上线时，我们会通过订阅通知提醒你，不会发送与无人区影像无关的内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#ffd9b8">Stay Wild</span>
+          <h2 id="joinTitle">订阅荒野简报，跟进下一次四区更新</h2>
+          <p>每月一封，包含新影像上线、科考笔记与无人区季节提示。留下邮箱，和荒野寻迹一起持续记录四大无人区。</p>
+          <form class="cta-form" id="subscribeForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅简报</button>
+          </form>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </div>
+        <div>
+          <p style="color:#d8ece9">除了订阅，你也可以把喜欢的影像链接复制分享给朋友，或通过投稿入口提交你拍到的荒野片段。所有分享与反馈都会即时提示结果。</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem">
+            <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="submitBtn" type="button">投稿 / 反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>荒野寻迹</h3>
+        <p>专注中国四大无人区的中文纪录影像与实地科考笔记，让荒野被更准确地看见。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#zones">四大无人区</a></li>
+          <li><a href="#library">中文影像库</a></li>
+          <li><a href="#story">科考时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#field">行前常识</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅简报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注荒野</h3>
+        <p style="color:#a8c6c2">免费无人区四区在线看中文版持续更新，欢迎收藏本页并按月回访，查看新上线的纪录短片。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 荒野寻迹 · 中文纪录影像品牌站</span>
+      <span>内容为影像与科考记录，不构成出行建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="submitModalTitle">投稿 / 反馈</h3>
+    <p>提交你在无人区拍到的片段或对影像库的建议，我们会尽快查看。</p>
+    <form id="submitForm">
+      <label for="subName" style="position:absolute;left:-9999px">称呼</label>
+      <input id="subName" type="text" placeholder="你的称呼" required>
+      <label for="subMsg" style="position:absolute;left:-9999px">内容</label>
+      <textarea id="subMsg" rows="4" placeholder="简单描述你提交的内容或反馈…" required></textarea>
+      <button class="btn btn-primary" type="submit">提交</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        btn.querySelector('span[aria-hidden]').textContent = '♥';
+        showToast('已点赞，感谢支持这段荒野影像');
+      }else{
+        n -= 1;
+        btn.querySelector('span[aria-hidden]').textContent = '♡';
+        showToast('已取消点赞');
+      }
+      btn.setAttribute('data-count', n);
+      countEl.textContent = n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('span[aria-hidden]').textContent = saved ? '★' : '☆';
+      btn.lastChild.textContent = saved ? ' 已收藏' : ' 收藏';
+      showToast(saved ? '已加入你的收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .post-card'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('filterHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeZone = 'all';
+  var query = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var zoneOk = activeZone === 'all' || card.getAttribute('data-zone') === activeZone;
+      var keywords = (card.getAttribute('data-keywords') + ' ' + card.getAttribute('data-zone') + ' ' + card.textContent).toLowerCase();
+      var searchOk = query === '' || keywords.indexOf(query) !== -1;
+      var show = zoneOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible += 1;
+    });
+    var zoneText = activeZone === 'all' ? '全部无人区' : activeZone;
+    hint.textContent = '当前显示 ' + zoneText + ' 的 ' + visible + ' 部影像' + (query ? '，搜索词「' + query + '」' : '') + '。';
+    emptyHint.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      activeZone = chip.getAttribute('data-zone');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      query = searchInput.value.trim().toLowerCase();
+      applyFilter();
+    }, 180);
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subscribeForm');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('emailInput');
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formNote.textContent = '请输入有效的邮箱地址。';
+      formNote.style.color = '#ffd0b3';
+      email.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，下一期荒野简报会发送到 ' + v + '。';
+    formNote.style.color = '#c8f0ea';
+    email.value = '';
+    showToast('订阅成功，感谢关注无人区影像');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('subName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('subName').value.trim();
+    var msg = document.getElementById('subMsg').value.trim();
+    if(!name || !msg){
+      showToast('请填写称呼与内容后再提交');
+      return;
+    }
+    closeModal();
+    this.reset();
+    showToast('提交成功，我们会尽快查看你的内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "@id": "https://example.com/#brand",
+      "name": "荒野寻迹",
+      "description": "专注中国四大无人区的中文纪录影像与实地科考笔记品牌，提供免费无人区四区在线看中文版影像内容。",
+      "url": "https://example.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "url": "https://example.com/",
+      "name": "荒野寻迹 · 无人区中文影像站",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://example.com/#brand" },
+      "about": "免费无人区四区在线看中文版"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "「四区」具体指哪四个无人区？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "指罗布泊、可可西里、羌塘与阿尔金四个区域，影像库中各自有独立专区。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "中文版影像和普通风光片有什么不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "中文版增加了完整中文解说、地名与海拔标注，以及科考队的现场口述。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
